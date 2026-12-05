@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aks056/DSA-JAVA/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [1859-sorting-the-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/1859-sorting-the-sentence) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aks056/DSA-JAVA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aks056/DSA-JAVA/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
 |  |
 | ------- |
@@ -28,4 +30,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aks056/DSA-JAVA/tree/master/3884-first-matching-character-from-both-ends) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
