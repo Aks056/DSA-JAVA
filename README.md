@@ -34,4 +34,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Array
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
