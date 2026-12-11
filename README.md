@@ -33,13 +33,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
