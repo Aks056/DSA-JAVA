@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aks056/DSA-JAVA/tree/master/1653-minimum-deletions-to-make-string-balanced) |
+| [1844-replace-all-digits-with-characters](https://github.com/Aks056/DSA-JAVA/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/1859-sorting-the-sentence) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
