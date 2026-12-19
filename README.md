@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Aks056/DSA-JAVA/tree/master/1844-replace-all-digits-with-characters) |
 | [1859-sorting-the-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/1859-sorting-the-sentence) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/Aks056/DSA-JAVA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aks056/DSA-JAVA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -60,4 +61,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/Aks056/DSA-JAVA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 <!---LeetCode Topics End-->
