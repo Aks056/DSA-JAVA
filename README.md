@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Aks056/DSA-JAVA/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Array
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Aks056/DSA-JAVA/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/Aks056/DSA-JAVA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/Aks056/DSA-JAVA/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
