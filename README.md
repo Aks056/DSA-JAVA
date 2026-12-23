@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/1859-sorting-the-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aks056/DSA-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/Aks056/DSA-JAVA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Aks056/DSA-JAVA/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/Aks056/DSA-JAVA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aks056/DSA-JAVA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aks056/DSA-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Aks056/DSA-JAVA/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
