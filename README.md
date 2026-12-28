@@ -62,10 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Aks056/DSA-JAVA/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3842-toggle-light-bulbs](https://github.com/Aks056/DSA-JAVA/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aks056/DSA-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Aks056/DSA-JAVA/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Aks056/DSA-JAVA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
