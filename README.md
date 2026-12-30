@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Aks056/DSA-JAVA/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aks056/DSA-JAVA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aks056/DSA-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Aks056/DSA-JAVA/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Aks056/DSA-JAVA/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [2295-replace-elements-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Aks056/DSA-JAVA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -102,4 +105,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Aks056/DSA-JAVA/tree/master/3894-traffic-signal-color) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
