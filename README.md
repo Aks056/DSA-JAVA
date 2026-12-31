@@ -113,4 +113,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Aks056/DSA-JAVA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
