@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Aks056/DSA-JAVA/tree/master/0035-search-insert-position) |
 | [0496-next-greater-element-i](https://github.com/Aks056/DSA-JAVA/tree/master/0496-next-greater-element-i) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aks056/DSA-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Aks056/DSA-JAVA/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Aks056/DSA-JAVA/tree/master/0035-search-insert-position) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Aks056/DSA-JAVA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Greedy
 |  |
